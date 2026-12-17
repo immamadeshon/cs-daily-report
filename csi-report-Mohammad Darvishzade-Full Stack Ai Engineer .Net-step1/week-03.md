@@ -87,9 +87,31 @@
 
 ---
 
+#### 📋 آیتم [2] : #chapter 2: Speaking C
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](../images/telegram-icon.svg) | https://t.me/c/5600839427/74|
+| ![لینکدین](../images/linkedin-icon.svg) | https://lnkd.in/p/ejir3ASE|
+| ![توییتر](../images/twitter-icon.svg) | https://x.com/immamadeshon/status/2133589425661555171?s=20|
+
+</div>
+#### 📋 آیتم [3] : [Introduction to Programming with CSharp](https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/tutorials/)
+
+<div dir="rtl">
+
+| شبکه اجتماعی | لینک |
+| --- | --- |
+| ![تلگرام](../images/telegram-icon.svg) | https://lnkd.in/p/eh_Z7DM9|
+| ![لینکدین](../images/linkedin-icon.svg) | https://t.me/c/5600839427/73|
+| ![توییتر](../images/twitter-icon.svg) | https://x.com/immamadeshon/status/2133543727498957231?s=20|
+
+</div>
 ### پنج‌شنبه (26-09-1405)
-- **ساعت کاری امروز:** x
-- **رضایت امروز:** [x]٪
+- **ساعت کاری امروز:** 4:00
+- **رضایت امروز:** [70]٪
 - **آیا به ۲۵ ساعت فعالیت برای شرکت در جلسه همیاری فنی رسیده‌اید؟** [خیر]
 
 **جلسات:**
@@ -98,7 +120,7 @@
 
 **گزارش توصیفی:**
 
-
+پست های مربوط به استادی آیتم هایی که انجام داده بودم رو گذاشتم. استادی آیتم های استپ بعدی رو شروع کردم. درخواست مذاکره مجدد رو دادم برای اسپرینت بعد.
 
 <br>
 
